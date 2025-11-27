@@ -95,8 +95,7 @@ void Ordem::Saida() {
     cout << "\n----------------------------------\n";
 }
 
-// --- ALGORITMOS DE ORDENAÇÃO ---
-
+//ALGORITMOS DE ORDENAÇÃO
 void Ordem::Bubble(int n) {
     if (Vazia()) return;
     for (int i = 0; i < n - 1; i++)
